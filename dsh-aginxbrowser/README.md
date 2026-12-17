@@ -1,5 +1,7 @@
 # aginxbrowser — DeepSeek Harness plugin
 
+> **Note:** The underlying Rust browser engine has been renamed from `aginxbrowser` to **[Diting (`yinnho/diting`)](https://github.com/yinnho/diting)** (same HTTP API on `:8089`, now `v0.16+` with 21-engine search, Firecrawl v1/v2, CDP, and built-in `diting mcp`). Self-hosted users should install `brew install yinnho/tap/diting`.
+
 [![dshfind](https://dshfind.com/api/badge/yinnho/aginxbrowser?lang=en)](https://dshfind.com/en/plugins/yinnho/aginxbrowser?ref=badge)
 
 Web access for DSH agents: **fetch JS-rendered / protected pages as clean markdown**, **aggregated search across 14 engines**, and **stateful interactive sessions** — all against a single-binary Rust browser engine, no local Chrome, no Node runtime.
