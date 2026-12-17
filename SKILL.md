@@ -20,6 +20,15 @@ description: >
   抓取/读取/搜索/截图/登录/填表/翻页/下载.
 ---
 
+> **⚠️ MOVED / DEPRECATED:** `aginxbrowser` has been renamed to **[Diting (`yinnho/diting`)](https://github.com/yinnho/diting)** (now `v0.16+` with built-in 15-tool `diting mcp` stdio, Firecrawl v1/v2 API, CDP, native WebMCP, and 21-engine meta-search).
+>
+> **Install the active skill instead:**
+> ```bash
+> npx skills add yinnho/diting
+> ```
+> **Install the binary:** `brew install yinnho/tap/diting` or see [github.com/yinnho/diting](https://github.com/yinnho/diting).
+
+
 # AginxBrowser — a browser engine for agents
 
 Every capability is one HTTP POST away from a local `aginxbrowser` process:
